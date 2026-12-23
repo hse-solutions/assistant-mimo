@@ -1,0 +1,11 @@
+.venv/
+.python/
+.tools/
+.cache/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+recordings/
+uv-install.sh
+
